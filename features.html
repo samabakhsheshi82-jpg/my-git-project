@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>پروژه گیت من | مفاهیم گیت</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, sans-serif;
+      background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+      color: #1f3a5f;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #1f3a5f;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 26px; margin-bottom: 8px; }
+    header p { font-size: 14px; opacity: 0.9; }
+    nav {
+      background: #2d4f7c;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+    nav a:hover { background: #007bff; }
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 650px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    .box h2 { margin-bottom: 20px; text-align: center; color: #1f3a5f; }
+    ul {
+      list-style: none;
+    }
+    li {
+      background: #eef2f7;
+      margin-bottom: 12px;
+      padding: 15px 20px;
+      border-radius: 10px;
+      line-height: 1.7;
+    }
+    li strong { color: #1f3a5f; }
+    footer {
+      background: #1f3a5f;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مفاهیم گیت</h1>
+    <p>مفاهیمی که در این پروژه پیاده‌سازی شده‌اند</p>
+  </header>
+
+  <nav>
+    <a href="index.html">خانه</a>
+    <a href="about.html">درباره پروژه</a>
+    <a href="features.html">مفاهیم گیت</a>
+  </nav>
+
+  <main>
+    <div class="box">
+      <h2>مفاهیم کلیدی</h2>
+      <ul>
+        <li><strong>کامیت (Commit):</strong> ثبت یک نسخه از تغییرات پروژه با یک پیام.</li>
+        <li><strong>شاخه (Branch):</strong> خط توسعه موازی برای کار روی قابلیت جدید بدون خراب کردن نسخه اصلی.</li>
+        <li><strong>ادغام (Merge):</strong> ترکیب تغییرات یک شاخه در شاخه دیگر.</li>
+        <li><strong>حل تعارض (Merge Conflict):</strong> وقتی دو شاخه یک خط مشترک را متفاوت تغییر دهند و گیت نتواند خودکار تصمیم بگیرد.</li>
+        <li><strong>پوش (Push):</strong> ارسال کامیت‌های محلی به مخزن دور مثل GitHub.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    ساخته شده توسط سما بخششی و هم‌گروهی S | 2026
+  </footer>
+</body>
+</html>
