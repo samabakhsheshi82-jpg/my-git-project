@@ -1,4 +1,0 @@
-HEAD
-status: feature A
-status: feature B
-feature/config-b
