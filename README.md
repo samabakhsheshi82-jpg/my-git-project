@@ -1,21 +1,26 @@
 # My Git Project
 
-پروژه درسی مدیریت نسخه با Git و GitHub.
+پروژه درسی مدیریت نسخه با Git و GitHub
 
 ## اعضای گروه
-- Sama Bakhsheshi
-- S (هم‌گروهی)
+- سما بخششی
+- هم‌گروهی: S
 
-## قابلیت‌ها
-- مدیریت شاخه‌ها (Branching)
-- حل تعارض (Merge Conflict Resolution)
-- کامیت‌های مرحله‌ای و معنادار
+## معرفی
+این پروژه شامل یک سایت سه صفحه‌ای است که با گیت مدیریت شده است:
+- index.html: صفحه خانه (تم آبی)
+- about.html: درباره پروژه (تم سبز)
+- features.html: مفاهیم گیت (تم بنفش)
+
+## مفاهیم پیاده‌سازی شده
+- کامیت‌گذاری مرحله‌ای
+- شاخه‌بندی (Branching)
+- ادغام (Merge)
+- حل تعارض (Merge Conflict)
+- پوش به GitHub
 
 ## نحوه اجرا
-python app.py
+فایل index.html را در مرورگر باز کنید.
 
-## ساختار شاخه‌ها
-- main: شاخه اصلی
-- feature/add-greeting: افزودن تابع
-- feature/config-a و feature/config-b: ایجاد و حل تعارض
-- feature/teammate: کار هم‌گروهی
+## لینک مخزن
+https://github.com/samabakhsheshi82-jpg/my-git-project
